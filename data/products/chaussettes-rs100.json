@@ -1,0 +1,242 @@
+{
+  "id": "chaussettes-rs100",
+  "source": "official",
+  "sourceNote": "Données issues du fichier officiel Decathlon (supermodel 300219), mis à jour le 16/11/2026.",
+  "category": "chaussettes",
+  "visual": "sock",
+  "brand": "DECATHLON",
+  "name": { "fr": "Chaussettes de sport hautes RS 100 – lot de 3" },
+  "description": {
+    "fr": "Cette chaussette de tennis Artengo à majorité coton, permet de débuter la pratique du tennis en toute confiance, avec un produit adapté aux contraintes de ce sport. Vendues en lot de 3 paires."
+  },
+  "designedFor": { "fr": "Le joueur de tennis débutant souhaitant une chaussette confortable adaptée à sa pratique." },
+  "price": 3.99,
+  "currency": "EUR",
+  "reviews": { "rating": 4.76, "count": 6927 },
+  "benefits": [
+    { "label": { "fr": "Résistance au frottement" }, "value": { "fr": "Talon et pointe renforcés pour plus de résistance." } },
+    { "label": { "fr": "Limitation des irritations" }, "value": { "fr": "Renforts bouclettes sur les zones de frottement. Confort du coton." } },
+    { "label": { "fr": "Maintien du produit" }, "value": { "fr": "Chaussette formée pour épouser le pied. Bonne élasticité donnée par l'élasthanne" } }
+  ],
+  "colors": [
+    {
+      "label": "blanc ultra", "hex": "#F7F7FF", "modelId": "8795952",
+      "images": [
+        "https://contents.mediadecathlon.com/p3061753/k$337c55202eef5213970d0dc3e895112f/picture.jpg",
+        "https://contents.mediadecathlon.com/p3061852/k$7c21bf222a216c6839ad5ac065030eeb/picture.jpg",
+        "https://contents.mediadecathlon.com/p3061770/k$038af16c7bf26be67714812be453b5c7/picture.jpg",
+        "https://contents.mediadecathlon.com/p3061802/k$023248fa542ebfbd0678f3adf4c30517/picture.jpg",
+        "https://contents.mediadecathlon.com/p3061862/k$07a78846c84880659338bed47befd3a5/picture.jpg"
+      ]
+    },
+    {
+      "label": "noir fumé", "hex": "#2C2B2E", "modelId": "8795951",
+      "images": [
+        "https://contents.mediadecathlon.com/p3061813/k$7a76e90bdc221cbf07d7ff142c671258/picture.jpg",
+        "https://contents.mediadecathlon.com/p3061887/k$bfe72e902f8593a206c497919e289ce5/picture.jpg",
+        "https://contents.mediadecathlon.com/p3061809/k$04d8a68b7bcbf2365779a9ed5a5ee4f6/picture.jpg",
+        "https://contents.mediadecathlon.com/p3061875/k$ad500a75bd627d3f186d55f5544e8529/picture.jpg",
+        "https://contents.mediadecathlon.com/p3061757/k$af295223c52d5903e661189712e201d4/picture.jpg"
+      ]
+    }
+  ],
+  "dna": {
+    "complexity": 1,
+    "decision": "impulse",
+    "fitCritical": false,
+    "serviceable": false,
+    "secondLife": false,
+    "usage": ["tennis", "squash", "badminton", "padel"]
+  },
+  "packs": [
+    { "qty": 3, "price": 3.99 }
+  ],
+  "sizeChart": [
+    { "label": "35/38", "min": 35, "max": 38 },
+    { "label": "39/42", "min": 39, "max": 42 },
+    { "label": "43/46", "min": 43, "max": 46 }
+  ],
+  "materials": [
+    { "name": { "fr": "Coton" }, "share": 79 },
+    { "name": { "fr": "Polyester" }, "share": 18 },
+    { "name": { "fr": "Polyamide" }, "share": 2 },
+    { "name": { "fr": "Élasthanne" }, "share": 1 }
+  ],
+  "accessories": [
+    {
+      "icon": "shoe",
+      "name": {
+        "fr": "Chaussures de sport ou de running"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "Chaussette à tige haute (mi-mollet) avec bouclette sous le talon, les orteils et la plante : elle se porte dans une chaussure de sport fermée."
+      }
+    },
+    {
+      "icon": "shirt",
+      "name": {
+        "fr": "Tenue de sport respirante (t-shirt, short)"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "Pour compléter une tenue de pratique : la fiche classe la chaussette en tennis, squash, badminton, padel et trail."
+      }
+    },
+    {
+      "icon": "bag",
+      "name": {
+        "fr": "Sac de sport"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "Vendue en lot de 3 paires : pratique pour garder une paire de rechange dans le sac."
+      }
+    },
+    {
+      "icon": "net",
+      "name": {
+        "fr": "Filet de lavage"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "La fiche officielle recommande un programme délicat : un filet protège la bouclette au lavage."
+      }
+    }
+  ],
+  "terrains": [
+    {
+      "id": "running",
+      "scene": "running",
+      "label": {
+        "fr": "Course"
+      },
+      "text": {
+        "fr": "La fiche officielle classe aussi cette chaussette parmi les chaussettes de trail (montantes). Sur les sorties courtes, ce sont les renforts et la bouclette qui travaillent."
+      },
+      "features": [
+        {
+          "fr": "Talon et pointe renforcés pour plus de résistance."
+        },
+        {
+          "fr": "Renforts bouclettes sur les zones de frottement."
+        },
+        {
+          "fr": "Chaussette formée pour épouser le pied."
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "scene": "fitness",
+      "label": {
+        "fr": "Fitness & raquettes"
+      },
+      "text": {
+        "fr": "Conçue pour le joueur de tennis débutant : appuis, changements de direction et frottements dans la chaussure. Les mêmes points comptent en salle."
+      },
+      "features": [
+        {
+          "fr": "Renforts bouclettes sur les zones de frottement."
+        },
+        {
+          "fr": "Bonne élasticité donnée par l'élasthanne."
+        },
+        {
+          "fr": "Tige haute, hauteur mi-mollet."
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "scene": "daily",
+      "label": {
+        "fr": "Au quotidien"
+      },
+      "text": {
+        "fr": "Majorité coton (79 %) et tige mi-mollet : la fiche la range aussi dans les « chaussettes chaudes » des indispensables de l'hiver."
+      },
+      "features": [
+        {
+          "fr": "Confort du coton (79 %)."
+        },
+        {
+          "fr": "Épaisseur fine."
+        },
+        {
+          "fr": "Vendues en lot de 3 paires."
+        }
+      ]
+    }
+  ],
+  "care": {
+    "repair": [
+      {
+        "text": {
+          "fr": "La fiche officielle n'indique aucune pièce remplaçable ni réparation pour cette chaussette."
+        },
+        "basis": "official"
+      }
+    ],
+    "maintenance": [
+      {
+        "text": {
+          "fr": "Laver avant la première utilisation."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Laver avec un programme délicat, 40 °C maximum."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Séchage en sèche-linge possible à basse température."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Ne pas repasser, ne pas nettoyer à sec, blanchiment exclu."
+        },
+        "basis": "official"
+      }
+    ],
+    "lifespan": [
+      {
+        "text": {
+          "fr": "Talon et pointe sont renforcés : ce sont les zones qui s'usent en premier."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Alterner les 3 paires du lot répartit l'usure."
+        },
+        "basis": "general"
+      },
+      {
+        "text": {
+          "fr": "Retourner la chaussette avant lavage préserve la bouclette."
+        },
+        "basis": "general"
+      }
+    ],
+    "secondLife": [
+      {
+        "text": {
+          "fr": "Une paire usée peut servir de chiffon d'entretien (vélo, chaussures)."
+        },
+        "basis": "general"
+      },
+      {
+        "text": {
+          "fr": "En fin de vie, déposer les textiles dans un point de collecte textile."
+        },
+        "basis": "general"
+      }
+    ]
+  }
+}

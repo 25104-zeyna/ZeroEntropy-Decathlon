@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "note": "Chaussettes RS 100 et vélo GRVL AF : données officielles Decathlon issues des fichiers du défi (supermodels 300219 et 342976). TERRA·FLUX 46 : concept fictif 2046 (source « illustrative »), ce n'est pas un produit Decathlon.",
+  "products": [
+    { "id": "chaussettes-rs100", "file": "products/chaussettes-rs100.json" },
+    { "id": "velo-gravel", "file": "products/velo-gravel.json" },
+    { "id": "terraflux-2046", "file": "products/terraflux-2046.json" }
+  ]
+}

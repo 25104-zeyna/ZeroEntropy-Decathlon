@@ -1,0 +1,45 @@
+/* =========================================================
+   Caméléon — Level 4: "L'essentiel pour vous" + Avis clients
+   Uses the existing tokens so every theme (and high contrast) applies.
+   ========================================================= */
+.smart { display: grid; gap: var(--sp-4); }
+.smart-top {
+  display: grid; gap: var(--sp-3); padding: var(--sp-4);
+  background: var(--c-surface-2); border-radius: var(--radius-sm);
+}
+.smart-intro { font-weight: 700; }
+.smart-levels { border: 0; padding: 0; margin: 0; min-width: 0; }
+.smart-levels-legend { font-size: var(--fs-sm); color: var(--c-text-muted); margin-bottom: var(--sp-2); padding: 0; }
+.smart-levels .prefs-seg { grid-template-columns: repeat(2, minmax(0, 12rem)); }
+.smart-origin, .smart-note { font-size: var(--fs-sm); color: var(--c-text-muted); }
+.smart-body { display: grid; gap: var(--sp-3); animation: smart-fade var(--dur) var(--ease); }
+@keyframes smart-fade { from { opacity: 0; } }
+.smart-body h3 { font-size: var(--fs-base); margin-top: var(--sp-2); }
+.smart-lead { font-size: var(--fs-lg); line-height: 1.5; }
+.smart-fiction { color: var(--c-warn); font-weight: 700; border: 1.5px dashed currentColor; border-radius: var(--radius-sm); padding: var(--sp-2) var(--sp-3); }
+.smart-points { list-style: none; padding: 0; display: grid; gap: var(--sp-3); }
+.smart-points li { display: grid; gap: 2px; padding-left: var(--sp-3); border-left: 3px solid var(--c-brand); }
+.smart-hints { padding-left: var(--sp-6); display: grid; gap: var(--sp-1); }
+.smart-terms { display: grid; gap: var(--sp-1) var(--sp-4); }
+.smart-terms dt { font-weight: 700; margin-top: var(--sp-2); }
+.smart-terms dd { margin: 0; color: var(--c-text-muted); }
+@media (min-width: 700px) {
+  .smart-terms { grid-template-columns: minmax(8rem, 14rem) 1fr; }
+  .smart-terms dt { margin-top: 0; }
+}
+.smart-terrain { padding: var(--sp-3) var(--sp-4); border: 1px solid var(--c-border); border-radius: var(--radius-sm); }
+.smart-terrain ul { padding-left: var(--sp-6); }
+.smart-group { border: 1px solid var(--c-border); border-radius: var(--radius-sm); padding: var(--sp-2) var(--sp-4); }
+.smart-group summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+.smart-group[open] summary { margin-bottom: var(--sp-2); }
+
+.reviews { display: grid; gap: var(--sp-3); }
+.reviews-aggregate { font-size: var(--fs-lg); }
+.reviews-src { font-size: var(--fs-sm); color: var(--c-text-muted); }
+.reviews-empty { padding: var(--sp-4); border: 1.5px dashed var(--c-border); border-radius: var(--radius-sm); display: grid; gap: var(--sp-2); }
+.reviews-controls { display: flex; flex-wrap: wrap; gap: var(--sp-3); }
+.reviews-list { list-style: none; padding: 0; display: grid; gap: var(--sp-3); }
+.review { padding: var(--sp-3) var(--sp-4); border: 1px solid var(--c-border); border-radius: var(--radius-sm); }
+.review blockquote { margin: var(--sp-2) 0; }
+.review-meta, .review-themes { font-size: var(--fs-sm); color: var(--c-text-muted); }
+.smart-more summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; color: var(--c-brand); }

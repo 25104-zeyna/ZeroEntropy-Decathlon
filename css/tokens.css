@@ -1,0 +1,110 @@
+/* =========================================================
+   Caméléon — Design tokens
+   Every visual value lives here. Themes only override tokens,
+   so a new product theme never needs new component CSS.
+   ========================================================= */
+
+:root {
+  /* Brand-neutral sport palette (contrast checked against --c-bg) */
+  --c-brand: #0a4fd6;          /* primary blue — 6.5:1 on white */
+  --c-brand-ink: #ffffff;
+  --c-accent: #00875a;         /* green, sustainability / Seconde Vie — 4.9:1 */
+  --c-warn: #a35200;           /* orange text — 5.1:1 */
+  --c-danger: #b3261e;         /* 6.3:1 */
+
+  --c-bg: #ffffff;
+  --c-surface: #f4f6fa;
+  --c-surface-2: #e8ecf3;
+  --c-text: #14181f;           /* 17:1 */
+  --c-text-muted: #4a5363;     /* 7.6:1 */
+  --c-border: #c9d0dc;
+  --c-focus: #ffbf47;          /* focus ring, visible on light and dark */
+
+  /* Typography — system stack: zero download, fast and legible */
+  --font-sans: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Inter Tight", "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, monospace;
+  --text-scale: 1;             /* changed by the accessibility panel */
+  --fs-sm: calc(0.875rem * var(--text-scale));
+  --fs-base: calc(1rem * var(--text-scale));
+  --fs-lg: calc(1.25rem * var(--text-scale));
+  --fs-xl: calc(1.75rem * var(--text-scale));
+  --fs-2xl: calc(2.5rem * var(--text-scale));
+  --lh: 1.55;
+
+  /* Spacing (4px grid) */
+  --sp-1: 0.25rem; --sp-2: 0.5rem; --sp-3: 0.75rem; --sp-4: 1rem;
+  --sp-6: 1.5rem;  --sp-8: 2rem;   --sp-12: 3rem;  --sp-16: 4rem;
+
+  --radius: 12px;
+  --radius-sm: 6px;
+  --shadow: 0 1px 2px rgb(16 24 40 / 0.04), 0 8px 24px rgb(16 24 40 / 0.06);
+  --shadow-lg: 0 2px 4px rgb(16 24 40 / 0.04), 0 24px 48px -12px rgb(16 24 40 / 0.18);
+  --c-header: rgb(255 255 255 / 0.82);
+  --c-hero-stage: #ffffff;
+  --maxw: 72rem;
+
+  /* Motion — set to 0 by reduced-motion */
+  --dur: 220ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* ---------- Themes chosen by the engine from product DNA ---------- */
+
+/* Simple products: airy, rounded, warm */
+[data-theme="simple"] {
+  /* Warm cream + soft sage (socks) */
+  --c-bg: #F5F1EA;             /* main background */
+  --c-surface: #FFFFFF;        /* cards */
+  --c-surface-2: #DDE8DF;      /* inputs & secondary areas */
+  --c-border: #D5DED7;
+  --c-text: #26332E;           /* 12:1 on cream */
+  --c-text-muted: #5C6862;     /* same hue, darker: 5.2:1 on cream, 4.6:1 on #DDE8DF, 5.8:1 on white (was #68766F: 4.2 / 3.8) */
+  --c-brand: #52796F;          /* sage — 4.9:1 with white text */
+  --c-brand-ink: #FFFFFF;
+  --c-accent: #3F6157;         /* darker sage for success text */
+  --c-header: rgb(245 241 234 / 0.85);
+  --c-hero-stage: #FFFFFF;
+  --radius: 20px;
+  --radius-sm: 12px;
+}
+
+/* Technical products: dense, blueprint-like, dark */
+[data-theme="technical"] {
+  --c-bg: #0b0e13;             /* carbon */
+  --c-surface: #141920;
+  --c-surface-2: #1e252f;
+  --c-text: #f2f4f7;           /* 17:1 on --c-bg */
+  --c-text-muted: #9aa5b5;     /* 7.4:1 */
+  --c-border: #29313d;
+  --c-brand: #c8f05a;          /* adventure lime — 14:1 on --c-bg */
+  --c-brand-ink: #0b0e13;
+  --c-accent: #c8f05a;
+  --c-warn: #ffb35c;
+  --c-danger: #ff8a80;         /* error text: 8.5:1 on --c-bg, 7.7:1 on --c-surface (#b3261e was 3.0 / 2.7) */
+  --c-header: rgb(11 14 19 / 0.8);
+  --c-hero-stage: #eceae6;     /* warm studio grey: shows the beige frame */
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 32px rgb(0 0 0 / 0.35);
+  --shadow-lg: 0 24px 64px -16px rgb(0 0 0 / 0.6);
+  --radius: 10px;
+  --radius-sm: 6px;
+}
+
+/* Intermediate products: light, structured */
+[data-theme="balanced"] {
+  --c-surface: #f1f5f2;
+  --c-brand: #0b6b4f;          /* 6.6:1 on white */
+  --radius: 10px;
+}
+
+/* ---------- User accessibility preferences ---------- */
+[data-contrast="high"] {
+  --c-bg: #000000; --c-surface: #000000; --c-surface-2: #1a1a1a;
+  --c-text: #ffffff; --c-text-muted: #ffffff; --c-border: #ffffff;
+  --c-brand: #ffd400; --c-brand-ink: #000000; --c-accent: #7dffb0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur: 0ms; }
+}
+[data-motion="reduced"] { --dur: 0ms; }

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caméléon — la page qui comprend le produit et la personne</title>
+  <meta name="description" content="Fiche produit adaptative — ZeroEntropy, Nuit de l'Info 2026, défi Decathlon.">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/modules.css">
+  <link rel="stylesheet" href="css/personalize.css">
+  <link rel="stylesheet" href="css/checkout.css">
+  <link rel="stylesheet" href="css/a11y.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="app.skip">Aller au contenu principal</a>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a class="brand" href="#/">Camé<span>léon</span></a>
+      <nav aria-label="Produits" class="product-switcher" id="product-switcher"></nav>
+      <button type="button" class="prefs-toggle" id="prefs-toggle" aria-controls="prefs-panel" aria-expanded="false">
+        <span class="prefs-toggle-icon" aria-hidden="true">Aa</span> <span class="prefs-toggle-text" data-i18n="prefs.toggle">Accessibilité</span>
+      </button>
+      <button type="button" class="cart-toggle" id="cart-toggle" aria-controls="cart-drawer" aria-expanded="false">
+        <span aria-hidden="true">🛒</span> <span data-i18n="cart.label">Panier</span>
+        <span class="cart-count" id="cart-count" hidden>0</span>
+      </button>
+    </div>
+    <!-- Preferences panel (filled by js/core/prefsView.js) -->
+    <div id="prefs-panel" class="prefs-panel" hidden></div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1" aria-busy="true">
+    <p data-i18n="app.loading">Chargement des produits…</p>
+  </main>
+
+  <!-- Cart drawer (filled by js/core/cartView.js) -->
+  <div id="cart-drawer" class="cart-drawer" hidden></div>
+
+  <!-- Announcements for screen readers (product changes, errors) -->
+  <div id="announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container"><p data-i18n="app.footer"></p></div>
+  </footer>
+
+  <noscript><p class="container">Cette application nécessite JavaScript.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,389 @@
+{
+  "id": "velo-gravel",
+  "source": "official",
+  "sourceNote": "Données issues du fichier officiel Decathlon (supermodel 342976), mis à jour le 16/11/2026.",
+  "category": "velo-gravel",
+  "visual": "bike",
+  "brand": "VAN RYSEL",
+  "name": { "fr": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige" },
+  "description": {
+    "fr": "En quête de liberté et de nature ? Sa transmission SRAM Apex mécanique 12 vitesses, ses pneus en 45mm de large et ses freins à disques hydrauliques vous porteront hors des sentiers battus en sécurité."
+  },
+  "designedFor": { "fr": "Notre nouvelle gamme de vélos gravel avec cadre aluminium a été conçue pour vous apporter un maximum de confort et de plaisir pour vos sorties régulières." },
+  "price": 1149.99,
+  "previousPrice": 1349.99,
+  "priceEnd": "2026-12-05",
+  "currency": "EUR",
+  "reviews": { "rating": 4.46, "count": 137 },
+  "benefits": [
+    { "label": { "fr": "Nombre de vitesses" }, "value": { "fr": "Transmission SRAM APEX 12 vitesses - Mono plateau 40T - Cassette 11/44" } },
+    { "label": { "fr": "Puissance de freinage" }, "value": { "fr": "Freins à disque hydrauliques SRAM APEX D1 - 160mm à l'avant et à l'arrière" } },
+    { "label": { "fr": "Rendement" }, "value": { "fr": "Roues aluminium - Pneus Hutchinson Touareg 700x45C - tubeless ready" } },
+    { "label": { "fr": "Légèreté" }, "value": { "fr": "Cadre aluminium - Fourche carbone - Poids du vélo complet à 10,88 kg en taille M" } },
+    { "label": { "fr": "Capacité de chargement" }, "value": { "fr": "Poids maximum utilisateur + chargement 110kg" } }
+  ],
+  "colors": [
+    {
+      "label": "beige crème", "hex": "#DECDBB", "modelId": "8766974",
+      "images": [
+        "https://contents.mediadecathlon.com/p2833332/k$59cd136a58efffe050be170c2b7f0cf5/picture.jpg",
+        "https://contents.mediadecathlon.com/p2833331/k$f5ef35addde65d7de48ad00880ffde2c/picture.jpg",
+        "https://contents.mediadecathlon.com/p2877357/k$67b380a41bedc86ce3468a57332bdad8/picture.jpg",
+        "https://contents.mediadecathlon.com/p2833329/k$b3389eb6940f293fbe4f558634065153/picture.jpg",
+        "https://contents.mediadecathlon.com/p3128415/k$acad58452ff7993d0b80a89396776f54/picture.jpg",
+        "https://contents.mediadecathlon.com/p3128416/k$e3920a65b7a24b971a573a2446cbd9d8/picture.jpg",
+        "https://contents.mediadecathlon.com/p2833330/k$edae9339552c01de1aa5499a27ce17cf/picture.jpg",
+        "https://contents.mediadecathlon.com/p2833334/k$b7057adfebd5b78e2c8443faee95f97a/picture.jpg",
+        "https://contents.mediadecathlon.com/p2833333/k$dcd1c5d966b1b8b76c8521eab693c3cf/picture.jpg",
+        "https://contents.mediadecathlon.com/p2833335/k$9f7d858e9b0e8ad88c788bef3ec54e7e/picture.jpg",
+        "https://contents.mediadecathlon.com/p2833336/k$d366d9ef5cd4ee6bb4623aeb8cef94ac/picture.jpg",
+        "https://contents.mediadecathlon.com/p2833337/k$5ad1e443f03b3d54033bd40c651a1f0f/picture.jpg"
+      ]
+    }
+  ],
+  "dna": {
+    "complexity": 5,
+    "decision": "investment",
+    "fitCritical": true,
+    "serviceable": true,
+    "secondLife": true,
+    "usage": ["gravel", "cyclotourisme", "bikepacking"]
+  },
+  "geometry": {
+    "note": { "fr": "Tailles cycliste officielles. Si vous êtes entre 2 tailles, en prenant la plus petite, vous aurez une position plus confortable et plus maniable sur les chemins gravel. La taille XXL (vendue en magasin) n'a pas de plage de taille indiquée." },
+    "sizes": [
+      { "label": "XS", "riderHeight": [154, 165] },
+      { "label": "S",  "riderHeight": [165, 173] },
+      { "label": "M",  "riderHeight": [173, 180] },
+      { "label": "L",  "riderHeight": [180, 188] },
+      { "label": "XL", "riderHeight": [188, 200] }
+    ]
+  },
+  "specs": [
+    { "group": { "fr": "Cadre et fourche" }, "items": [
+      { "label": { "fr": "Cadre" }, "value": { "fr": "Aluminium 6061 double épaisseur, 1870 g en taille M" } },
+      { "label": { "fr": "Fourche" }, "value": { "fr": "Carbone, pivot aluminium, 3 inserts latéraux" } },
+      { "label": { "fr": "Passage de pneus" }, "value": { "fr": "Jusqu'à 50 mm" } },
+      { "label": { "fr": "Compatibilités" }, "value": { "fr": "Garde-boue et porte-bagage" } }
+    ]},
+    { "group": { "fr": "Transmission" }, "items": [
+      { "label": { "fr": "Groupe" }, "value": { "fr": "SRAM Apex 1x12 vitesses" } },
+      { "label": { "fr": "Pédalier" }, "value": { "fr": "SRAM Apex 1 D1 DUB WIDE 40T" } },
+      { "label": { "fr": "Manivelles" }, "value": { "fr": "XS/S 165 mm · M/L 172,5 mm · XL 175 mm" } },
+      { "label": { "fr": "Dérailleur arrière" }, "value": { "fr": "SRAM Apex 12 XPLR D1" } },
+      { "label": { "fr": "Cassette" }, "value": { "fr": "SRAM Apex XPLR PG-1231, 12 vitesses, 11/44T" } },
+      { "label": { "fr": "Chaîne" }, "value": { "fr": "SRAM Apex D1 12 vitesses, 114 maillons" } },
+      { "label": { "fr": "Boîtier de pédalier" }, "value": { "fr": "BSA 68 mm SRAM DUB ROAD WIDE" } }
+    ]},
+    { "group": { "fr": "Freinage" }, "items": [
+      { "label": { "fr": "Freins" }, "value": { "fr": "Hydrauliques SRAM Apex D1 Flatmount" } },
+      { "label": { "fr": "Disques" }, "value": { "fr": "SRAM Paceline 160 mm centerlock, avant et arrière" } },
+      { "label": { "fr": "Plaquettes" }, "value": { "fr": "SRAM steel-backed organic" } }
+    ]},
+    { "group": { "fr": "Roues et pneus" }, "items": [
+      { "label": { "fr": "Jantes" }, "value": { "fr": "Aluminium 6069, largeur interne 27 mm, hauteur 19 mm, 28 rayons" } },
+      { "label": { "fr": "Axes" }, "value": { "fr": "Traversants 12x100 mm (avant), 12x142 mm (arrière)" } },
+      { "label": { "fr": "Tubeless" }, "value": { "fr": "Tubeless ready (kit non fourni)" } },
+      { "label": { "fr": "Poids des roues" }, "value": { "fr": "1877 g" } },
+      { "label": { "fr": "Pneus" }, "value": { "fr": "Hutchinson Touareg 45x700 mm, 590 g par pneu" } },
+      { "label": { "fr": "Pression (chambre à air)" }, "value": { "fr": "2,5 à 3,5 bar (38 à 51 psi)" } }
+    ]},
+    { "group": { "fr": "Poste de pilotage et position" }, "items": [
+      { "label": { "fr": "Cintre" }, "value": { "fr": "Aluminium 6061 T6, Ø 31,8 mm, flare 16°, reach 70 mm, drop 130 mm" } },
+      { "label": { "fr": "Largeur du cintre" }, "value": { "fr": "XS 400 mm · S 420 mm · M/L 440 mm · XL 460 mm" } },
+      { "label": { "fr": "Potence" }, "value": { "fr": "Aluminium 6061 T6, 7°/-7° : XS 60 · S 70 · M 80 · L 90 · XL 100 mm" } },
+      { "label": { "fr": "Selle" }, "value": { "fr": "DECATHLON Confort 30°, 155 x 250 mm, chariot acier" } },
+      { "label": { "fr": "Tige de selle" }, "value": { "fr": "B'TWIN aluminium 6061 T6, Ø 27,2 mm" } }
+    ]},
+    { "group": { "fr": "Poids et charge" }, "items": [
+      { "label": { "fr": "Poids (approx.)" }, "value": { "fr": "XS 10,50 · S 10,70 · M 10,88 · L 10,95 · XL 10,98 kg" } },
+      { "label": { "fr": "Charge maximale" }, "value": { "fr": "110 kg (utilisateur + chargement)" } }
+    ]},
+    { "group": { "fr": "Livré avec" }, "items": [
+      { "label": { "fr": "Accessoires" }, "value": { "fr": "Pédales plates, 2 cales de frein, sonnette, éclairage avant et arrière, clé dynamométrique, graisse pour tige de selle" } }
+    ]},
+    { "group": { "fr": "Garantie" }, "items": [
+      { "label": { "fr": "Durée" }, "value": { "fr": "À vie pour le cadre, 5 ans pour la fourche carbone, 2 ans pour la peinture et les composants" } }
+    ]}
+  ],
+  "accessories": [
+    {
+      "icon": "helmet",
+      "name": {
+        "fr": "Casque de vélo"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "Vélo conçu pour sortir des sentiers battus (gravel, bikepacking) : le casque est l'équipement de sécurité de base."
+      }
+    },
+    {
+      "icon": "light",
+      "name": {
+        "fr": "Éclairage plus puissant"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "Un éclairage avant et arrière est déjà livré avec le vélo ; un modèle plus puissant n'est utile que pour rouler de nuit hors des routes."
+      }
+    },
+    {
+      "icon": "tools",
+      "name": {
+        "fr": "Kit de réparation (multi-outil, démonte-pneus, chambre à air)"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "Les pneus Hutchinson Touareg 45 mm sont montés en chambre à air : de quoi réparer une crevaison loin de tout."
+      }
+    },
+    {
+      "icon": "pump",
+      "name": {
+        "fr": "Pompe avec manomètre"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "La fiche indique une pression de 2,5 à 3,5 bar (38 à 51 psi) : un manomètre permet de la régler précisément."
+      }
+    },
+    {
+      "icon": "bottle",
+      "name": {
+        "fr": "Bidons et porte-bidons"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "La fourche carbone a trois inserts latéraux pour fixer des porte-bidons additionnels."
+      }
+    },
+    {
+      "icon": "tubeless",
+      "name": {
+        "fr": "Valves tubeless + liquide préventif"
+      },
+      "kind": "official",
+      "why": {
+        "fr": "Pour passer les pneus en tubeless : références citées dans la fiche officielle (valves 8551979, liquide 8363393)."
+      },
+      "ref": "8551979 · 8363393"
+    },
+    {
+      "icon": "shield",
+      "name": {
+        "fr": "Stickers de protection du cadre"
+      },
+      "kind": "official",
+      "why": {
+        "fr": "Recommandés par la fiche officielle en cas d'utilisation de sacoches ; résistent à l'eau, aux UV et aux déchirures."
+      },
+      "ref": "8486947"
+    },
+    {
+      "icon": "pedal",
+      "name": {
+        "fr": "Pédales automatiques"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "Le vélo est livré avec des pédales plates ; la fiche conseille des pédales automatiques pour exploiter pleinement ses qualités."
+      }
+    },
+    {
+      "icon": "bag",
+      "name": {
+        "fr": "Sacoches de bikepacking"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "Cadre et fourche compatibles garde-boue et porte-bagage, inserts sur la fourche : prévu pour les premières aventures en bikepacking."
+      }
+    }
+  ],
+  "terrains": [
+    {
+      "id": "asphalt",
+      "scene": "asphalt",
+      "label": {
+        "fr": "Route"
+      },
+      "text": {
+        "fr": "Sur l'asphalte, la transmission mono-plateau et le poids contenu du vélo assurent des liaisons régulières entre deux chemins."
+      },
+      "features": [
+        {
+          "fr": "SRAM Apex 1x12, plateau 40T, cassette 11/44."
+        },
+        {
+          "fr": "Poids approximatif : 10,88 kg en taille M."
+        },
+        {
+          "fr": "Fourche carbone pour la rigidité et le dynamisme."
+        }
+      ]
+    },
+    {
+      "id": "gravel",
+      "scene": "gravel",
+      "label": {
+        "fr": "Chemins gravel"
+      },
+      "text": {
+        "fr": "Le terrain de jeu principal : chemins de gravier et chemins agricoles, testés par Decathlon lors de longues sorties."
+      },
+      "features": [
+        {
+          "fr": "Pneus Hutchinson Touareg 700x45, tubeless ready."
+        },
+        {
+          "fr": "Cintre flare 16° pour le confort et la maniabilité."
+        },
+        {
+          "fr": "Tige de selle Ø 27,2 mm qui filtre vibrations et chocs."
+        }
+      ]
+    },
+    {
+      "id": "rough",
+      "scene": "rough",
+      "label": {
+        "fr": "Terrain accidenté"
+      },
+      "text": {
+        "fr": "Sur la rocaille, le sous-bois ou la boue, la fiche mise sur le passage de pneus large et un freinage puissant."
+      },
+      "features": [
+        {
+          "fr": "Passage de pneus jusqu'à 50 mm."
+        },
+        {
+          "fr": "Freins à disque hydrauliques SRAM Apex D1, 160 mm."
+        },
+        {
+          "fr": "Jantes aluminium 27 mm interne, 28 rayons."
+        }
+      ]
+    },
+    {
+      "id": "adventure",
+      "scene": "adventure",
+      "label": {
+        "fr": "Aventure"
+      },
+      "text": {
+        "fr": "Pensé pour les premières aventures en bikepacking : on charge le vélo et on part plusieurs jours."
+      },
+      "features": [
+        {
+          "fr": "Cadre et fourche compatibles garde-boue et porte-bagage."
+        },
+        {
+          "fr": "Trois inserts latéraux sur la fourche."
+        },
+        {
+          "fr": "Charge maximale : 110 kg (cycliste + chargement)."
+        }
+      ]
+    }
+  ],
+  "care": {
+    "repair": [
+      {
+        "text": {
+          "fr": "La fiche officielle référence une page de pièces détachées pour ce modèle."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Composants identifiés : chaîne SRAM Apex D1 12 v (114 maillons), cassette PG-1231 11/44, plaquettes SRAM steel-backed organic, disques Paceline 160 mm centerlock."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Passage en tubeless possible avec les valves 8551979 et le liquide 8363393."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Livré avec 2 cales de frein et une clé dynamométrique."
+        },
+        "basis": "official"
+      }
+    ],
+    "maintenance": [
+      {
+        "text": {
+          "fr": "Ne pas utiliser de jet haute pression pour laver le vélo."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Nettoyer après chaque sortie, surtout en terrain boueux ou poussiéreux."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Après le lavage : sécher au chiffon, lubrifier la transmission."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Vérifier la pression des pneus et l'efficacité des freins avant chaque sortie."
+        },
+        "basis": "official"
+      }
+    ],
+    "lifespan": [
+      {
+        "text": {
+          "fr": "Stocker dans un endroit sec et tempéré ; en milieu salin, laver après chaque utilisation."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Protéger le cadre avec les stickers 8486947 en cas de sacoches."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Ne pas dépasser 110 kg (cycliste + chargement)."
+        },
+        "basis": "official"
+      },
+      {
+        "text": {
+          "fr": "Garantie : à vie pour le cadre, 5 ans pour la fourche carbone, 2 ans pour la peinture et les composants."
+        },
+        "basis": "official"
+      }
+    ],
+    "secondLife": [
+      {
+        "text": {
+          "fr": "Un vélo entretenu (factures, pièces changées) se revend ou se donne plus facilement."
+        },
+        "basis": "general"
+      },
+      {
+        "text": {
+          "fr": "Les pièces encore bonnes (roues, selle, pédales) peuvent équiper un autre vélo."
+        },
+        "basis": "general"
+      },
+      {
+        "text": {
+          "fr": "En fin de vie, l'aluminium du cadre se recycle dans une filière métaux."
+        },
+        "basis": "general"
+      }
+    ]
+  }
+}

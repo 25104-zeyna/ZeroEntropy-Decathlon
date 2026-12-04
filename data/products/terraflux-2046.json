@@ -1,0 +1,269 @@
+{
+  "id": "terraflux-2046",
+  "source": "illustrative",
+  "sourceNote": "Concept fictif imaginé pour l'année 2046 par ZeroEntropy. Ce n'est pas un produit Decathlon : nom, caractéristiques, prix et impact environnemental sont inventés.",
+  "category": "chaussures-trail",
+  "visual": "generic",
+  "brand": "Concept 2046",
+  "innovationYear": 2046,
+  "name": { "fr": "TERRA·FLUX 46 – chaussures de trail adaptatives (concept 2046)" },
+  "description": {
+    "fr": "Concept fictif : une chaussure de trail dont la semelle se transforme pendant la course. Une mousse à mémoire de forme se raffermit sur le rocher et s'assouplit dans la boue et les descentes, pilotée par des capteurs de pression et un micro-processeur embarqué. Elle apprend la foulée de chaque coureur pendant ses 50 premiers kilomètres."
+  },
+  "designedFor": { "fr": "Le traileur qui enchaîne terrains variés et veut une chaussure qui s'adapte à lui, plutôt que l'inverse." },
+  "price": 289,
+  "currency": "EUR",
+  "benefits": [
+    { "label": { "fr": "Adaptation au terrain" }, "value": { "fr": "Semelle à rigidité variable : ferme sur sol dur, souple et accrocheuse sur sol meuble (concept)." } },
+    { "label": { "fr": "Foulée personnalisée" }, "value": { "fr": "Apprentissage de la foulée sur 50 km pour ajuster amorti et maintien (concept)." } },
+    { "label": { "fr": "Sans batterie" }, "value": { "fr": "Recharge par l'énergie de chaque appui, aucun câble ni chargeur (concept)." } },
+    { "label": { "fr": "Réparable" }, "value": { "fr": "Semelle et tige démontables, pièces remplaçables séparément (concept)." } }
+  ],
+  "colors": [
+    {
+      "label": "noir / vert lime", "hex": "#9BE22D",
+      "images": [
+        "data/images/terraflux-2046.png"
+      ]
+    }
+  ],
+  "dna": {
+    "complexity": 3,
+    "decision": "considered",
+    "fitCritical": true,
+    "serviceable": true,
+    "secondLife": true,
+    "usage": ["trail", "running", "randonnée rapide"]
+  },
+  "packs": [
+    { "qty": 1, "price": 289 }
+  ],
+  "sizeChart": [
+    { "label": "38-39", "min": 38, "max": 39 },
+    { "label": "40-41", "min": 40, "max": 41 },
+    { "label": "42-43", "min": 42, "max": 43 },
+    { "label": "44-45", "min": 44, "max": 45 },
+    { "label": "46-47", "min": 46, "max": 47 }
+  ],
+  "materials": [
+    { "name": { "fr": "Mousse bio-sourcée à mémoire de forme (fictive)" }, "share": 45,
+      "benefit": { "fr": "Change de rigidité selon le terrain détecté." } },
+    { "name": { "fr": "Tige en fil recyclé tricoté" }, "share": 35,
+      "benefit": { "fr": "Respirante, maintient le pied sans points de pression." } },
+    { "name": { "fr": "Caoutchouc recyclé à crampons variables (fictif)" }, "share": 15,
+      "benefit": { "fr": "Accroche sur rocher humide et terrain gras." } },
+    { "name": { "fr": "Capteurs et micro-processeur souples" }, "share": 5,
+      "benefit": { "fr": "Mesurent appuis et terrain, pilotent la semelle." } }
+  ],
+  "specs": [
+    { "group": { "fr": "Concept" }, "items": [
+      { "label": { "fr": "Statut" }, "value": { "fr": "Produit fictif, année d'innovation 2046" } },
+      { "label": { "fr": "Catégorie" }, "value": { "fr": "Chaussure de trail running" } },
+      { "label": { "fr": "Objectif" }, "value": { "fr": "Une seule paire pour tous les terrains" } }
+    ]},
+    { "group": { "fr": "Technologies (fictives)" }, "items": [
+      { "label": { "fr": "Semelle" }, "value": { "fr": "Mousse à rigidité variable, 3 zones pilotées" } },
+      { "label": { "fr": "Capteurs" }, "value": { "fr": "12 capteurs de pression + centrale inertielle" } },
+      { "label": { "fr": "Temps de réaction" }, "value": { "fr": "Moins de 20 ms entre deux appuis" } },
+      { "label": { "fr": "Énergie" }, "value": { "fr": "Récupération piézoélectrique, sans batterie" } }
+    ]},
+    { "group": { "fr": "Caractéristiques (fictives)" }, "items": [
+      { "label": { "fr": "Poids" }, "value": { "fr": "260 g (taille 42)" } },
+      { "label": { "fr": "Drop" }, "value": { "fr": "Variable de 4 à 8 mm" } },
+      { "label": { "fr": "Crampons" }, "value": { "fr": "4 à 6 mm selon le terrain détecté" } },
+      { "label": { "fr": "Réparabilité" }, "value": { "fr": "Semelle, tige et capteurs remplaçables" } }
+    ]},
+    { "group": { "fr": "Impact environnemental (estimation fictive)" }, "items": [
+      { "label": { "fr": "Matières recyclées ou bio-sourcées" }, "value": { "fr": "95 %" } },
+      { "label": { "fr": "Empreinte carbone" }, "value": { "fr": "Environ 6 kg CO2e par paire" } },
+      { "label": { "fr": "Fin de vie" }, "value": { "fr": "Démontage en 4 matières, reprise et recyclage" } }
+    ]}
+  ],
+  "accessories": [
+    {
+      "icon": "pack",
+      "name": {
+        "fr": "Sac de trail running"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "Pour porter l'essentiel sur les longues sorties en terrain varié."
+      }
+    },
+    {
+      "icon": "bottle",
+      "name": {
+        "fr": "Gilet ou poche d'hydratation"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "Boire sans s'arrêter sur les sentiers de montagne."
+      }
+    },
+    {
+      "icon": "shirt",
+      "name": {
+        "fr": "Vêtements techniques respirants"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "La tige tricotée est respirante : une tenue respirante va dans le même sens."
+      }
+    },
+    {
+      "icon": "poles",
+      "name": {
+        "fr": "Bâtons de trail"
+      },
+      "kind": "generic",
+      "why": {
+        "fr": "Utiles dans les montées et descentes raides en montagne."
+      }
+    },
+    {
+      "icon": "sole",
+      "name": {
+        "fr": "Semelle de rechange TERRA·FLUX"
+      },
+      "kind": "fictional",
+      "why": {
+        "fr": "Concept 2046 : semelle démontable et remplaçable séparément, pour prolonger la chaussure."
+      }
+    }
+  ],
+  "terrains": [
+    {
+      "id": "rock",
+      "scene": "rock",
+      "label": {
+        "fr": "Sentiers rocheux"
+      },
+      "text": {
+        "fr": "Concept 2046 : sur le rocher, la semelle se raffermit pour plus de précision."
+      },
+      "features": [
+        {
+          "fr": "Semelle à rigidité variable, 3 zones pilotées (fictif)."
+        },
+        {
+          "fr": "Caoutchouc recyclé à crampons variables (fictif)."
+        },
+        {
+          "fr": "Crampons de 4 à 6 mm selon le terrain détecté (fictif)."
+        }
+      ]
+    },
+    {
+      "id": "mud",
+      "scene": "mud",
+      "label": {
+        "fr": "Chemins boueux"
+      },
+      "text": {
+        "fr": "Concept 2046 : sur sol meuble, la semelle s'assouplit et cherche l'accroche."
+      },
+      "features": [
+        {
+          "fr": "Souple et accrocheuse sur sol meuble (fictif)."
+        },
+        {
+          "fr": "Accroche sur terrain gras (fictif)."
+        },
+        {
+          "fr": "12 capteurs de pression + centrale inertielle (fictif)."
+        }
+      ]
+    },
+    {
+      "id": "descent",
+      "scene": "descent",
+      "label": {
+        "fr": "Descentes"
+      },
+      "text": {
+        "fr": "Concept 2046 : en descente, la mousse s'assouplit et le drop s'ajuste."
+      },
+      "features": [
+        {
+          "fr": "Drop variable de 4 à 8 mm (fictif)."
+        },
+        {
+          "fr": "Moins de 20 ms de réaction entre deux appuis (fictif)."
+        },
+        {
+          "fr": "Apprentissage de la foulée sur 50 km (fictif)."
+        }
+      ]
+    },
+    {
+      "id": "mountain",
+      "scene": "mountain",
+      "label": {
+        "fr": "Sentiers de montagne"
+      },
+      "text": {
+        "fr": "Concept 2046 : une seule paire pour enchaîner tous les terrains d'une sortie en montagne."
+      },
+      "features": [
+        {
+          "fr": "260 g en taille 42 (fictif)."
+        },
+        {
+          "fr": "Tige en fil recyclé tricoté, respirante (fictif)."
+        },
+        {
+          "fr": "Sans batterie : recharge par chaque appui (fictif)."
+        }
+      ]
+    }
+  ],
+  "care": {
+    "note": {
+      "fr": "Informations fictives : elles appartiennent au concept TERRA·FLUX 46 imaginé pour 2046."
+    },
+    "repair": [
+      {
+        "text": {
+          "fr": "Semelle, tige et capteurs remplaçables séparément."
+        },
+        "basis": "fictional"
+      },
+      {
+        "text": {
+          "fr": "Démontage en 4 matières pour réparer ou recycler."
+        },
+        "basis": "fictional"
+      }
+    ],
+    "maintenance": [
+      {
+        "text": {
+          "fr": "Aucune batterie à entretenir : énergie récupérée à chaque appui."
+        },
+        "basis": "fictional"
+      }
+    ],
+    "lifespan": [
+      {
+        "text": {
+          "fr": "Changer la semelle usée plutôt que toute la chaussure."
+        },
+        "basis": "fictional"
+      }
+    ],
+    "secondLife": [
+      {
+        "text": {
+          "fr": "Fin de vie : démontage en 4 matières, reprise et recyclage."
+        },
+        "basis": "fictional"
+      },
+      {
+        "text": {
+          "fr": "95 % de matières recyclées ou bio-sourcées."
+        },
+        "basis": "fictional"
+      }
+    ]
+  }
+}

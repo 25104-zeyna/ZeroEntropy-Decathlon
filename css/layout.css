@@ -1,0 +1,99 @@
+/* =========================================================
+   Caméléon — Page layouts chosen by the engine
+   main[data-layout="compact"]  : simple products
+   main[data-layout="layered"]  : technical products
+   ========================================================= */
+
+/* ---------- Header product switcher ---------- */
+.brand { text-decoration: none; color: var(--c-text); }
+.product-switcher ul {
+  list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--sp-2);
+}
+.product-switcher a {
+  display: inline-block; padding: var(--sp-2) var(--sp-4);
+  border: 1px solid var(--c-border); border-radius: 999px;
+  color: var(--c-text); text-decoration: none; font-size: var(--fs-sm); font-weight: 600;
+  min-height: 44px; line-height: 26px; /* touch target */
+}
+.product-switcher a:hover { border-color: var(--c-brand); }
+.product-switcher a[aria-current="page"] {
+  background: var(--c-brand); border-color: var(--c-brand); color: var(--c-brand-ink);
+}
+
+/* ---------- Shared ---------- */
+.slot-hero, .slot-main {
+  display: grid; gap: var(--sp-6); align-content: start;
+  grid-template-columns: minmax(0, 1fr); /* never wider than the screen */
+  min-width: 0;
+}
+.hero { grid-template-columns: minmax(0, 1fr); }
+.hero > *, .module { min-width: 0; }
+.module h2 { margin-bottom: var(--sp-4); }
+
+/* =========================================================
+   COMPACT — short, visual, quick decision
+   ========================================================= */
+[data-layout="compact"] .slot-hero { margin-bottom: var(--sp-6); }
+[data-layout="compact"] .hero { display: grid; gap: var(--sp-6); }
+[data-layout="compact"] .hero-visual {
+  background: var(--c-surface); border-radius: var(--radius);
+  padding: var(--sp-8); display: grid; place-items: center; aspect-ratio: 4 / 3;
+}
+[data-layout="compact"] .product-visual { width: min(70%, 260px); }
+[data-layout="compact"] .module {
+  background: var(--c-surface); border-radius: var(--radius); padding: var(--sp-6);
+}
+[data-layout="compact"] .module h2 { font-size: var(--fs-lg); }
+
+@media (min-width: 900px) {
+  main[data-layout="compact"] {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-12); align-items: start;
+  }
+  [data-layout="compact"] .slot-hero { position: sticky; top: var(--sp-6); }
+}
+
+/* =========================================================
+   LAYERED — detailed, sectioned, with a sticky section menu
+   ========================================================= */
+[data-layout="layered"] .slot-hero { margin-bottom: var(--sp-8); }
+[data-layout="layered"] .hero {
+  display: grid; gap: var(--sp-6); align-items: center;
+  padding-bottom: var(--sp-6); border-bottom: 1px solid var(--c-border);
+}
+[data-layout="layered"] .hero-visual {
+  padding: var(--sp-6);
+  background:
+    linear-gradient(var(--c-border) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, var(--c-border) 1px, transparent 1px) 0 0 / 24px 24px,
+    var(--c-surface);
+  border: 1px solid var(--c-border); border-radius: var(--radius);
+}
+[data-layout="layered"] .module {
+  padding-block: var(--sp-8); border-bottom: 1px solid var(--c-border);
+  scroll-margin-top: var(--sp-4);
+}
+[data-layout="layered"] .module h2 {
+  font-size: var(--fs-lg); text-transform: uppercase; letter-spacing: 0.06em;
+}
+[data-layout="layered"] .module h2::before {
+  content: "▍"; color: var(--c-brand);
+}
+
+.section-nav ul { list-style: none; padding: 0; display: flex; gap: var(--sp-2); overflow-x: auto; }
+.section-nav a {
+  display: block; padding: var(--sp-2) var(--sp-3); white-space: nowrap;
+  color: var(--c-text-muted); text-decoration: none; font-size: var(--fs-sm);
+  border-left: 3px solid transparent; min-height: 44px; line-height: 28px;
+}
+.section-nav a:hover { color: var(--c-text); border-left-color: var(--c-brand); }
+
+@media (min-width: 900px) {
+  main[data-layout="layered"] {
+    display: grid; grid-template-columns: 15rem minmax(0, 1fr); column-gap: var(--sp-12);
+  }
+  [data-layout="layered"] .slot-hero { grid-column: 1 / -1; }
+  [data-layout="layered"] .hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+  .section-nav { position: sticky; top: var(--sp-6); align-self: start; }
+  .section-nav ul { flex-direction: column; gap: 0; }
+  [data-layout="layered"] .module:first-child { padding-top: 0; }
+}
